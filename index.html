@@ -1,154 +1,443 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Marcelo Henrique da Silva | Full-stack Developer</title>
+    <title>Marcelo Henrique da Silva | Full-stack Software Engineer</title>
     <meta
       name="description"
-      content="Currículo profissional de Marcelo Henrique da Silva, desenvolvedor full-stack com foco em Python, Django, FastAPI, Vue.js e resolução de problemas de negócio com impacto técnico e operacional."
+      content="Full-stack software engineer at Buser, founder of Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js and applied AI in production."
     />
-    <meta property="og:title" content="Marcelo Henrique da Silva | Full-stack Developer" />
+    <link rel="canonical" href="https://marcelos.dev/" />
+    <meta property="og:title" content="Marcelo Henrique da Silva | Full-stack Software Engineer" />
     <meta
       property="og:description"
-      content="Desenvolvedor full-stack com foco em Python e Vue.js, especialista em transformar desafios de negócio em soluções técnicas escaláveis."
+      content="Full-stack software engineer at Buser, founder of Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js and applied AI in production."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://marcelos.dev/" />
+    <meta property="og:image" content="https://marcelos.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Marcelo Henrique da Silva — Full-stack Software Engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Marcelo Henrique da Silva | Full-stack Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack software engineer at Buser, founder of Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js and applied AI in production."
+    />
+    <meta name="twitter:image" content="https://marcelos.dev/og-image.png" />
+    <meta name="twitter:image:alt" content="Marcelo Henrique da Silva — Full-stack Software Engineer" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://marcelos.dev/",
+        "name": "Marcelo Henrique da Silva — Full-stack Software Engineer",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Marcelo Henrique da Silva",
+          "jobTitle": "Full-stack Software Engineer",
+          "url": "https://marcelos.dev/",
+          "email": "mailto:mhenrique94@outlook.com",
+          "sameAs": [
+            "https://linkedin.com/in/marcelohsilva",
+            "https://github.com/mhenrique94"
+          ],
+          "worksFor": [
+            { "@type": "Organization", "name": "Buser Brasil" },
+            { "@type": "Organization", "name": "Maniva Software" }
+          ],
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Centro Universitário FMU" },
+            { "@type": "CollegeOrUniversity", "name": "California State University, Northridge" },
+            { "@type": "EducationalOrganization", "name": "Etec Votorantim" }
+          ],
+          "knowsLanguage": [
+            { "@type": "Language", "name": "Portuguese" },
+            { "@type": "Language", "name": "English" }
+          ],
+          "knowsAbout": [
+            "Python",
+            "Django",
+            "FastAPI",
+            "Vue.js",
+            "Applied AI",
+            "LangChain",
+            "LangGraph",
+            "PostgreSQL",
+            "Terraform"
+          ]
+        }
+      }
+    </script>
   </head>
   <body>
     <main class="page">
       <header class="hero">
         <div>
           <h1>Marcelo Henrique da Silva</h1>
-          <p class="role" data-lang="pt">Desenvolvedor Full-stack | Especialista em Python e Vue.js</p>
-          <p class="role" data-lang="en">Full-stack Developer | Python and Vue.js Specialist</p>
+          <p class="role" data-lang="pt">
+            Engenheiro de Software Full-stack | Python, Django, FastAPI, Vue.js &amp; IA Aplicada | Fundador @
+            Maniva Software (HelpMed)
+          </p>
+          <p class="role" data-lang="en">
+            Full-stack Software Engineer | Python, Django, FastAPI, Vue.js &amp; Applied AI | Founder @
+            Maniva Software (HelpMed)
+          </p>
           <p class="location" data-lang="pt">São Paulo, Brasil</p>
-          <p class="location" data-lang="en">Sao Paulo, Brazil</p>
+          <p class="location" data-lang="en">São Paulo, Brazil</p>
         </div>
 
         <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button type="button" id="btn-pt" data-set-lang="pt" aria-pressed="true">PT</button>
-          <button type="button" id="btn-en" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" id="btn-pt" data-set-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" id="btn-en" data-set-lang="en" aria-pressed="true">EN</button>
         </div>
       </header>
 
-      <section class="contact">
-        <a href="mailto:mhenrique94@outlook.com">mhenrique94@outlook.com</a>
-        <span aria-hidden="true">|</span>
-        <a href="https://linkedin.com/in/marcelohsilva" target="_blank" rel="noreferrer">LinkedIn</a>
-        <span aria-hidden="true">|</span>
-        <a href="https://github.com/mhenrique94" target="_blank" rel="noreferrer">GitHub</a>
+      <section class="contact" aria-label="Contact and links">
+        <div class="contact-row contact-primary">
+          <a href="mailto:mhenrique94@outlook.com">mhenrique94@outlook.com</a>
+          <a href="https://linkedin.com/in/marcelohsilva" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/mhenrique94" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div class="contact-row contact-products">
+          <span class="contact-label" data-lang="pt">Estúdio &amp; produto</span>
+          <span class="contact-label" data-lang="en">Studio &amp; product</span>
+          <a href="https://manivasoftware.com.br" target="_blank" rel="noreferrer">manivasoftware.com.br</a>
+          <a href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>
+        </div>
       </section>
 
       <section class="block" data-lang="pt">
         <h2>Resumo profissional</h2>
         <p>
-          Desenvolvedor Full-stack com trajetória sólida no ecossistema Python (Django e FastAPI) e JavaScript
-          (Vue.js), com foco em aplicações escaláveis e APIs de alta disponibilidade. Engenheiro de Produção por
-          formação, aplico visão analítica para otimizar processos e gerar impacto operacional e financeiro consistente.
-          Atuo também na evolução de fluxos com IA, incluindo integração com LLMs, automação de testes e documentação
-          técnica para acelerar entregas.
+          Sou engenheiro de software full-stack com quase 5 anos construindo produtos digitais em escala na Buser
+          Brasil (100% remoto), atuando de ponta a ponta do discovery técnico e de dados até a arquitetura, entrega
+          em produção e impacto mensurável no negócio.
+        </p>
+        <p>
+          Nos últimos anos, grande parte do meu trabalho tem sido colocar IA e LLMs em produção real sob restrições
+          concretas de negócio, custo e confiabilidade. Na Buser, construí o agente de IA de upsell em produção no
+          buser.com.br (1º lugar no Desafio IA interno), reestruturei os endpoints de reserva via WhatsApp para compra
+          conversacional e participei da migração do atendimento para webchat embarcado com roteamento para IA
+          proprietária, reduzindo em ~99% as aberturas no WhatsApp.
+        </p>
+        <p>
+          Em paralelo à minha atuação de produto, conduzo a Maniva Software, meu estúdio independente de produtos
+          digitais. Nosso principal produto no ar hoje é o HelpMed (<a href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>), um assistente clínico de IA para
+          médicos e estudantes de medicina construído com Python, Django, Nuxt, LangChain e LangGraph, integrando 5
+          provedores LLM com busca paralela de evidências científicas, BYOK cifrado, redação de PII, controles de
+          privacidade (LGPD) e infraestrutura gerenciada com Terraform.
+        </p>
+        <p>
+          Trabalho com forte mentalidade de produto, em parceria direta com PMs, Design, Jurídico, Financeiro e
+          Marketing para clarear escopo, antecipar riscos arquiteturais e entregar software sustentável em produção.
+        </p>
+        <p>
+          Stack principal: Python, Django, FastAPI, Vue.js, Nuxt, TypeScript, PostgreSQL, Redis, Docker, LangChain,
+          LangGraph e Terraform.
         </p>
       </section>
 
       <section class="block" data-lang="en">
         <h2>Professional summary</h2>
         <p>
-          Full-stack Developer with a strong background in the Python ecosystem (Django and FastAPI) and JavaScript
-          (Vue.js), focused on scalable applications and high-availability APIs. With a Production Engineering degree,
-          I bring an analytical approach to process optimization and measurable operational impact. I also work on
-          AI-driven workflow improvements, including LLM integrations, test automation, and technical documentation to
-          speed up delivery.
+          I am a full-stack software engineer with nearly 5 years building production products at scale at Buser
+          Brasil (100% remote), working end-to-end from technical and data discovery to architecture,
+          backend/frontend delivery, and measurable business outcomes.
+        </p>
+        <p>
+          Over the last few years, much of my work has focused on putting AI and LLMs into real production
+          environments under business, cost, and reliability constraints. At Buser, I built an internal AI upsell
+          agent running live on buser.com.br (1st place in the company's internal AI Challenge), restructured
+          WhatsApp booking endpoints for conversational sales, and helped shift customer support to an embedded
+          webchat + proprietary AI routing flow that cut WhatsApp openings by ~99%.
+        </p>
+        <p>
+          Outside my core product role, I run Maniva Software, my independent studio for digital products. Our main
+          product live today is HelpMed (<a href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>), an AI clinical assistant for physicians and medical students
+          built with Python, Django, Nuxt, LangChain, and LangGraph, integrating 5 LLM providers with parallel
+          clinical evidence lookup, encrypted BYOK, PII redaction, data privacy (LGPD) workflows, and Terraform-managed
+          infrastructure.
+        </p>
+        <p>
+          I work with a strong product mindset, collaborating directly with PMs, Designers, Legal, Finance, and
+          Marketing to clarify scope, flag architectural risks early, and ship maintainable software that holds up in
+          production.
+        </p>
+        <p>
+          Core stack: Python, Django, FastAPI, Vue.js, Nuxt, TypeScript, PostgreSQL, Redis, Docker, LangChain,
+          LangGraph, and Terraform.
         </p>
       </section>
 
       <section class="block" data-lang="pt">
         <h2>Competências técnicas</h2>
-        <ul>
-          <li>Back-end: Python (Django, Django REST Framework, FastAPI), PostgreSQL</li>
-          <li>Front-end: Vue.js, Nuxt 3, React, Next.js, Vuetify, CSS3/SASS, HTML5</li>
-          <li>Autenticação e dados: Supabase (Email/Password), modelagem e persistência relacional</li>
-          <li>E-commerce e Fintech: gateways de pagamento, checkout e upsell</li>
-          <li>Engenharia e IA: integração de LLMs via API, LangChain, Docker, APIs REST, testes automatizados e observabilidade</li>
-          <li>Metodologias: Agile (Scrum/Kanban) e código limpo</li>
+        <ul class="skill-list">
+          <li>
+            <strong>IA Aplicada:</strong> LLMs em produção, agentes com LangChain/LangGraph, roteamento e fallback
+            entre modelos, streaming SSE, fundamentos de RAG, privacidade/PII e LGPD.
+          </li>
+          <li>
+            <strong>Engenharia de Produto &amp; Full-stack:</strong> Python, Django/DRF, FastAPI, Vue.js/Nuxt,
+            Next.js/React, TypeScript, PostgreSQL, Redis, Docker e testes automatizados.
+          </li>
+          <li>
+            <strong>Plataforma, Infra &amp; Operação:</strong> CI/CD, Cloudflare, Terraform, Sentry, PostHog,
+            Databricks, Unleash e Linux.
+          </li>
         </ul>
       </section>
 
       <section class="block" data-lang="en">
         <h2>Technical skills</h2>
-        <ul>
-          <li>Back-end: Python (Django, Django REST Framework, FastAPI), PostgreSQL</li>
-          <li>Front-end: Vue.js, Nuxt 3, React, Next.js, Vuetify, CSS3/SASS, HTML5</li>
-          <li>Authentication and data: Supabase (Email/Password), relational data modeling and persistence</li>
-          <li>E-commerce and Fintech: payment gateways, checkout and upsell flows</li>
-          <li>Engineering and AI: LLM API integrations, LangChain, Docker, REST APIs, automated tests and observability</li>
-          <li>Methodologies: Agile (Scrum/Kanban) and clean code</li>
+        <ul class="skill-list">
+          <li>
+            <strong>Applied AI:</strong> production LLMs, LangChain/LangGraph agents, model routing and fallback, SSE
+            streaming, RAG fundamentals, privacy/PII and LGPD.
+          </li>
+          <li>
+            <strong>Product &amp; Full-stack Engineering:</strong> Python, Django/DRF, FastAPI, Vue.js/Nuxt,
+            Next.js/React, TypeScript, PostgreSQL, Redis, Docker and automated testing.
+          </li>
+          <li>
+            <strong>Platform, Infra &amp; Operations:</strong> CI/CD, Cloudflare, Terraform, Sentry, PostHog,
+            Databricks, Unleash and Linux.
+          </li>
         </ul>
       </section>
 
       <section class="block" data-lang="pt">
         <h2>Experiência profissional</h2>
-        <article>
-          <h3>Buser Brasil | Desenvolvedor de Software Full-stack</h3>
-          <p class="meta">Abril 2022 - Presente</p>
+        <article class="job job-group">
+          <h3>Buser Brasil</h3>
+          <p class="meta">abr de 2022 – presente · Remoto</p>
+          <div class="role-timeline">
+            <div class="role-entry is-current">
+              <h4>Engenheiro de Software</h4>
+              <p class="meta">jul de 2023 – presente</p>
+              <ul>
+                <li>
+                  <strong>Agente de IA de Upsell (1º lugar, Desafio IA interno):</strong> construí o assistente LLM de
+                  upsell no ar em buser.com.br com heurísticas de negócio, fallback entre modelos, cache Redis, rate
+                  limiting e kill switch — 500K+ viagens avaliadas, &lt;1% de erro e nova receita recorrente em adicionais.
+                </li>
+                <li>
+                  <strong>Reembolso em Carteira:</strong> liderei discovery em dados e entrega full-stack do reembolso de
+                  cancelamentos em saldo com rollout progressivo, reaproveitando o fluxo existente sem nova operação
+                  contábil nem migration — 65K+ cancelamentos processados com ~26% retidos no ecossistema.
+                </li>
+                <li>
+                  <strong>Novo Atendimento (Webchat + IA):</strong> desenvolvi roteamento full-stack por janela da viagem
+                  entre webchat embarcado com transbordo humano e IA proprietária, com kill switch, fallback e monitoramento
+                  de erros — ~99% menos aberturas no WhatsApp e redução direta de custos de mensageria.
+                </li>
+                <li>
+                  <strong>Livros Digitais e NF-e (Skeelo + NS Tecnologia):</strong> coordenei e implementei backend e
+                  rotinas assíncronas de elegibilidade, ativação em fila e emissão de NF-e com consolidação financeira —
+                  380K+ NF-e emitidas (99%+ autorização) com otimização tributária relevante.
+                </li>
+                <li>
+                  <strong>Vendas Conversacionais (Maria GPT):</strong> reestruturei endpoints de reserva para WhatsApp sobre
+                  a integração existente com Hi-API para conectar um assistente LLM, automatizando a jornada de compra
+                  conversacional em escala.
+                </li>
+                <li>
+                  <strong>Receita e Operação:</strong> evoluí upsells de checkout (bagagem, seguros, upgrades) sobre
+                  gateways de pagamento existentes para elevar o ticket médio; centralizei a regra de taxa de cancelamento
+                  em serviço único entre checkout e pós-compra; substituí JSON manual de frota por interface interativa,
+                  reduzindo setup de 30 para 5 min (~83% mais rápido).
+                </li>
+              </ul>
+            </div>
+            <div class="role-entry">
+              <h4>Estagiário de Desenvolvimento Full-stack</h4>
+              <p class="meta">abr de 2022 – jul de 2023</p>
+              <ul>
+                <li>
+                  Desenvolvimento e manutenção de funcionalidades web com Vue.js (JavaScript) no frontend e Django (Python)
+                  no backend.
+                </li>
+                <li>
+                  Escrita de testes automatizados com Jest e Pytest em ambiente local containerizado com Docker.
+                </li>
+                <li>
+                  Atuação diária com Produto, Design e pares de engenharia em programação em par e revisões de código.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="job">
+          <h3>Maniva Software — Fundador &amp; Engenheiro de Software</h3>
+          <p class="meta">mai de 2026 – presente · Remoto</p>
+          <p class="job-summary">
+            Estúdio independente de software focado na criação de produtos digitais próprios e entregas web sob medida
+            de ponta a ponta — da descoberta de produto e arquitetura até deploy em nuvem, SEO técnico e operação em
+            produção. Site:
+            <a href="https://manivasoftware.com.br" target="_blank" rel="noreferrer">manivasoftware.com.br</a>.
+          </p>
           <ul>
             <li>
-              Reestruturei endpoints de reserva para WhatsApp com integração de assistentes de IA (LLMs), habilitando
-              jornada conversacional de compra com geração consistente de receita.
+              <strong>HelpMed (<a href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>):</strong> assistente clínico de IA em produção (SaaS) para médicos e
+              estudantes de medicina. Construção de fluxos de agentes com LangChain e LangGraph para busca paralela de
+              evidências científicas (PubMed, SciELO e diretrizes) e calculadoras clínicas, integrando 5 provedores LLM
+              com BYOK cifrado, roteamento por tier, fallback automático, gestão de contexto, streaming SSE, pagamentos
+              via Stripe, redação de PII, controles de LGPD e infraestrutura gerenciada com Terraform.
             </li>
             <li>
-              Desenvolvi recursos de upsell no checkout (bagagem, seguros e upgrades), aumentando ticket médio e
-              fortalecendo a estratégia de monetização da plataforma.
-            </li>
-            <li>
-              Projetei interface dinâmica para gestão de layouts de frota, substituindo configuração manual em JSON e
-              reduzindo tempo de setup operacional em mais de 80%.
-            </li>
-            <li>
-              Atuei na evolução dos fluxos de marcação e remarcação de assentos no pós-venda, melhorando eficiência
-              operacional e contribuindo para ganhos recorrentes de produto.
-            </li>
-            <li>
-              Arquitetei e implementei programa de indicação (MGM), ampliando aquisição orgânica e impacto de negócio.
+              <strong>Entregas web publicadas sob a marca Maniva Software:</strong> desenvolvimento e publicação com
+              pipelines automatizados de SEO e performance para O Khul da Rainha (khul.com.br) e Martelozzo Móveis
+              (martelozzo.com.br).
             </li>
           </ul>
+        </article>
+        <article class="job">
+          <h3>The HEINEKEN Company — Analista de Logística Jr.</h3>
+          <p class="meta">mar de 2021 – abr de 2022 · São Paulo, Brasil</p>
+          <p class="job-summary">
+            Atuação na otimização de frota, reprogramação de cargas em SAP, logística reversa de pallets e suporte
+            operacional a centros de distribuição e transportadores, com participação em frentes de melhoria contínua
+            (PDCA, RCFA, Kaizen e 5S) voltadas a indicadores de desempenho e redução de custos de frete.
+          </p>
+        </article>
+        <article class="job">
+          <h3>Syngenta — Estagiário de Supply Chain LATAM</h3>
+          <p class="meta">out de 2019 – dez de 2020 · São Paulo, Brasil</p>
+          <p class="job-summary">
+            Automação de relatórios de KPIs de Supply Chain LATAM com Power BI, PowerQuery e SharePoint, além da
+            estruturação e análise de dados de qualidade, vendas, inventário e nível de serviço em apoio aos comitês
+            regionais de lançamento de produtos.
+          </p>
+        </article>
+        <article class="job">
+          <h3>Stony Brook University — Pesquisador</h3>
+          <p class="meta">jun de 2016 – ago de 2016 · Stony Brook, EUA</p>
+          <p class="job-summary">
+            Programa de pesquisa acadêmica em Nova York sob orientação da Prof.ª Kathleen Araujo, apoiando estudos
+            sobre política, sustentabilidade e investimentos globais em biocombustíveis.
+          </p>
         </article>
       </section>
 
       <section class="block" data-lang="en">
         <h2>Professional experience</h2>
-        <article>
-          <h3>Buser Brasil | Full-stack Software Developer</h3>
-          <p class="meta">April 2022 - Present</p>
+        <article class="job job-group">
+          <h3>Buser Brasil</h3>
+          <p class="meta">Apr 2022 – Present · Remote</p>
+          <div class="role-timeline">
+            <div class="role-entry is-current">
+              <h4>Software Engineer</h4>
+              <p class="meta">Jul 2023 – Present</p>
+              <ul>
+                <li>
+                  <strong>AI Upsell Agent (1st place, internal AI Challenge):</strong> built the LLM upsell assistant live
+                  on buser.com.br with business heuristics, model fallback, Redis cache, rate limits, and a kill switch —
+                  500K+ trips evaluated, &lt;1% error rate, driving recurring ancillary sales.
+                </li>
+                <li>
+                  <strong>Wallet Refund Retention:</strong> led data discovery and full-stack rollout of cancellation
+                  refunds to wallet credit with progressive user flags, reusing existing ledger flows (zero new accounting
+                  ops or DB migrations) — 65K+ cancellations processed with ~26% retained in-ecosystem.
+                </li>
+                <li>
+                  <strong>Customer Support Routing:</strong> shipped full-stack routing by trip window between embedded
+                  webchat (human handoff) and proprietary AI with kill switch, fallback, and error monitoring — ~99% fewer
+                  WhatsApp openings, cutting direct messaging costs.
+                </li>
+                <li>
+                  <strong>Digital Books &amp; E-Invoicing (Skeelo + NS Tecnologia):</strong> led technical coordination and
+                  backend automation for eligibility, queued activation, and automated electronic tax invoices with
+                  Finance reconciliation — 380K+ invoices issued (99%+ authorization) and measurable tax optimization.
+                </li>
+                <li>
+                  <strong>Conversational Sales (Maria GPT):</strong> restructured WhatsApp booking endpoints on existing
+                  Hi-API integration to connect an LLM assistant, automating the conversational booking flow at scale.
+                </li>
+                <li>
+                  <strong>Revenue &amp; Ops:</strong> evolved checkout upsells (baggage, insurance, upgrades) over existing
+                  payment gateways to lift average order value; centralized cancellation fee rules into one service across
+                  checkout and post-purchase flows; replaced manual JSON fleet config with an interactive UI, cutting
+                  vehicle setup from 30 to 5 minutes (~83% faster).
+                </li>
+              </ul>
+            </div>
+            <div class="role-entry">
+              <h4>Full-stack Developer Intern</h4>
+              <p class="meta">Apr 2022 – Jul 2023</p>
+              <ul>
+                <li>
+                  Built and maintained web features using Vue.js (JavaScript) on the frontend and Django (Python) on the
+                  backend.
+                </li>
+                <li>
+                  Wrote automated unit and integration tests with Jest and Pytest in containerized Docker development
+                  environments.
+                </li>
+                <li>
+                  Collaborated daily with Product, Design, and engineering peers through pair programming and code reviews.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="job">
+          <h3>Maniva Software — Founder &amp; Software Engineer</h3>
+          <p class="meta">May 2026 – Present · Remote</p>
+          <p class="job-summary">
+            Independent software studio focused on building proprietary digital products and custom web engineering
+            end-to-end — from product discovery and architecture to cloud deployment, technical SEO, and production
+            operations. Website:
+            <a href="https://manivasoftware.com.br" target="_blank" rel="noreferrer">manivasoftware.com.br</a>.
+          </p>
           <ul>
             <li>
-              Restructured WhatsApp booking endpoints with AI assistant (LLM) integrations, enabling conversational
-              commerce flows with consistent revenue generation.
+              <strong>HelpMed (<a href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>):</strong> SaaS AI clinical assistant live in production for physicians and
+              medical students. Built multi-step agent workflows with LangChain and LangGraph for parallel scientific
+              evidence lookup (PubMed, SciELO, clinical guidelines) and medical calculators, integrating 5 LLM
+              providers with encrypted BYOK, tier-based model routing, fallback, context management, streaming SSE,
+              Stripe billing, PII redaction, data privacy (LGPD) workflows, and Terraform-managed infrastructure.
             </li>
             <li>
-              Built checkout upsell features (extra baggage, insurance and category upgrades), increasing average ticket
-              size and strengthening monetization.
-            </li>
-            <li>
-              Designed a dynamic fleet layout management interface, replacing manual JSON configuration and reducing
-              operational setup time by over 80%.
-            </li>
-            <li>
-              Improved seat assignment and rebooking post-sales workflows, raising operational efficiency and product
-              impact.
-            </li>
-            <li>
-              Architected and implemented a member-get-member referral program, driving organic acquisition and business
-              growth.
+              <strong>Custom web deliveries under Maniva Software:</strong> designed, built, and shipped production
+              websites with automated SEO and performance pipelines for O Khul da Rainha (khul.com.br) and Martelozzo
+              Móveis (martelozzo.com.br).
             </li>
           </ul>
+        </article>
+        <article class="job">
+          <h3>The HEINEKEN Company — Logistics Analyst</h3>
+          <p class="meta">Mar 2021 – Apr 2022 · São Paulo, Brazil</p>
+          <p class="job-summary">
+            Managed fleet utilization, carrier rescheduling (SAP), reverse pallet logistics, and distribution center
+            operational support while contributing to continuous improvement initiatives (PDCA, RCFA, Kaizen, 5S)
+            focused on service KPIs and freight cost reduction.
+          </p>
+        </article>
+        <article class="job">
+          <h3>Syngenta — LATAM Supply Chain Intern</h3>
+          <p class="meta">Oct 2019 – Dec 2020 · São Paulo, Brazil</p>
+          <p class="job-summary">
+            Automated LATAM supply chain KPI reporting using Power BI, PowerQuery, and SharePoint, and analyzed quality,
+            sales, inventory, and service-level data to support regional product launch committees.
+          </p>
+        </article>
+        <article class="job">
+          <h3>Stony Brook University — Research Intern</h3>
+          <p class="meta">Jun 2016 – Aug 2016 · Stony Brook, United States</p>
+          <p class="job-summary">
+            Academic research program in New York under Prof. Kathleen Araujo, supporting research on global biofuels
+            policy, sustainability, and investment dynamics.
+          </p>
         </article>
       </section>
 
@@ -156,31 +445,62 @@
         <h2>Projetos pessoais</h2>
         <ul class="project-list">
           <li class="project-item">
-            <p class="project-head">
-              <strong>HelpMed</strong>
-              <a href="https://helpmed.app/" target="_blank" rel="noreferrer">Site</a>
+            <div class="project-head">
+              <h3>HelpMed</h3>
+              <a href="https://helpmed.app" target="_blank" rel="noreferrer">Site do HelpMed</a>
+            </div>
+            <p class="project-line">
+              <span class="project-label">Projeto</span> Assistente clínico de IA em produção para médicos e
+              estudantes de medicina, com busca paralela de evidências científicas (PubMed, SciELO e diretrizes),
+              calculadoras clínicas, roteamento entre 5 provedores LLM, streaming SSE, privacidade/LGPD e
+              infraestrutura com Terraform.
             </p>
-            <p class="project-line"><span class="project-label">Projeto</span> Plataforma de pesquisa médica com IA para consulta em bases científicas e diretrizes, com respostas verificadas e referências.</p>
-            <p class="project-line"><span class="project-label">Stack</span> Nuxt 3, Vuetify, Django, Django REST Framework, Supabase, PostgreSQL e Docker.</p>
-            <p class="project-line"><span class="project-label">Resultado</span> Produto em produção com trial e planos pagos.</p>
+            <p class="project-line">
+              <span class="project-label">Stack</span> Python, Django/DRF, Nuxt/Vue, PostgreSQL, Redis,
+              LangChain/LangGraph, Docker e Terraform.
+            </p>
+            <p class="project-line">
+              <span class="project-label">Resultado</span> Produto SaaS no ar em helpmed.app com trial e planos pagos.
+            </p>
           </li>
           <li class="project-item">
-            <p class="project-head">
-              <strong>JobScouter</strong>
-              <a href="https://github.com/mhenrique94/jobscouter" target="_blank" rel="noreferrer">Repositório</a>
+            <div class="project-head">
+              <h3>JobScouter</h3>
+              <a href="https://github.com/mhenrique94/jobscouter" target="_blank" rel="noreferrer">Repositório do JobScouter</a>
+            </div>
+            <p class="project-line">
+              <span class="project-label">Projeto</span> Projeto open source ativo de coleta e triagem de vagas remotas
+              com contribuições da comunidade. Faz ingestão idempotente, filtros estáticos e análise com Gemini em JSON
+              estruturado (score e resumo), com fallback entre modelos e degradação graciosa sem chave de API.
             </p>
-            <p class="project-line"><span class="project-label">Projeto</span> Plataforma de job matching para vagas remotas que coleta oportunidades em múltiplas fontes, aplica filtros de ruído e usa IA (Gemini) para score de compatibilidade.</p>
-            <p class="project-line"><span class="project-label">Stack</span> Python, FastAPI, Next.js e PostgreSQL.</p>
-            <p class="project-line"><span class="project-label">Resultado</span> Pipeline ponta a ponta (coleta, análise e dashboard) com API e interface web.</p>
+            <p class="project-line">
+              <span class="project-label">Stack</span> Python, FastAPI, SQLModel, Alembic, PostgreSQL, Next.js/React e
+              Docker Compose.
+            </p>
+            <p class="project-line">
+              <span class="project-label">Resultado</span> Pipeline ponta a ponta com API, dashboard, suíte de testes no
+              backend e CI.
+            </p>
           </li>
           <li class="project-item">
-            <p class="project-head">
-              <strong>Content-Scour</strong>
-              <a href="https://github.com/mhenrique94/content-scour" target="_blank" rel="noreferrer">Repositório</a>
+            <div class="project-head">
+              <h3>OpenCode Portal</h3>
+              <a href="https://github.com/mhenrique94/opencode-portal" target="_blank" rel="noreferrer">Repositório do OpenCode Portal</a>
+            </div>
+            <p class="project-line">
+              <span class="project-label">Projeto</span> CLI open source em Python stdlib (zero dependências
+              externas) que conecta um chat local a uma instância remota do OpenCode via HTTP para listar e criar
+              sessões, enviar prompts e responder permissões e formulários. Inclui pareamento por token single-use,
+              permissões restritas de arquivo, fila FIFO por chat, estado isolado por sessão, validação de caminhos e
+              comando doctor.
             </p>
-            <p class="project-line"><span class="project-label">Projeto</span> Solução em Python para apoiar fluxos de criação e curadoria de conteúdo assistidos por IA.</p>
-            <p class="project-line"><span class="project-label">Stack</span> Python e automação de pipelines de conteúdo.</p>
-            <p class="project-line"><span class="project-label">Resultado</span> Base para acelerar produção e revisão de conteúdo com apoio de IA.</p>
+            <p class="project-line">
+              <span class="project-label">Stack</span> Python (stdlib), HTTP/REST e GitHub Actions.
+            </p>
+            <p class="project-line">
+              <span class="project-label">Resultado</span> Ferramenta operacional com suíte de testes unitários e E2E e
+              CI.
+            </p>
           </li>
         </ul>
       </section>
@@ -189,31 +509,63 @@
         <h2>Personal projects</h2>
         <ul class="project-list">
           <li class="project-item">
-            <p class="project-head">
-              <strong>HelpMed</strong>
-              <a href="https://helpmed.app/" target="_blank" rel="noreferrer">Website</a>
+            <div class="project-head">
+              <h3>HelpMed</h3>
+              <a href="https://helpmed.app" target="_blank" rel="noreferrer">HelpMed website</a>
+            </div>
+            <p class="project-line">
+              <span class="project-label">Project</span> Production AI clinical assistant for physicians and medical
+              students at helpmed.app, with parallel scientific evidence lookup (PubMed, SciELO, and clinical
+              guidelines), medical calculators, routing across 5 LLM providers, SSE streaming, privacy/LGPD controls,
+              and Terraform-managed infrastructure.
             </p>
-            <p class="project-line"><span class="project-label">Project</span> AI-powered medical research platform that queries scientific databases and guidelines, returning evidence-based answers with references.</p>
-            <p class="project-line"><span class="project-label">Stack</span> Nuxt 3, Vuetify, Django, Django REST Framework, Supabase, PostgreSQL, and Docker.</p>
-            <p class="project-line"><span class="project-label">Outcome</span> Production product with free trial and paid plans.</p>
+            <p class="project-line">
+              <span class="project-label">Stack</span> Python, Django/DRF, Nuxt/Vue, PostgreSQL, Redis,
+              LangChain/LangGraph, Docker, and Terraform.
+            </p>
+            <p class="project-line">
+              <span class="project-label">Outcome</span> SaaS product live in production with a free trial and paid
+              plans.
+            </p>
           </li>
           <li class="project-item">
-            <p class="project-head">
-              <strong>JobScouter</strong>
-              <a href="https://github.com/mhenrique94/jobscouter" target="_blank" rel="noreferrer">Repository</a>
+            <div class="project-head">
+              <h3>JobScouter</h3>
+              <a href="https://github.com/mhenrique94/jobscouter" target="_blank" rel="noreferrer">JobScouter repository</a>
+            </div>
+            <p class="project-line">
+              <span class="project-label">Project</span> Active open-source remote job collection and screening
+              pipeline with community contributions. Runs idempotent ingestion, static filters, and Gemini analysis
+              with structured JSON scoring and summaries, including model fallback and graceful degradation without an
+              API key.
             </p>
-            <p class="project-line"><span class="project-label">Project</span> Remote job matching platform that aggregates openings from multiple sources, applies noise-reduction filters, and uses AI (Gemini) to generate compatibility scores.</p>
-            <p class="project-line"><span class="project-label">Stack</span> Python, FastAPI, Next.js, and PostgreSQL.</p>
-            <p class="project-line"><span class="project-label">Outcome</span> End-to-end pipeline (ingestion, analysis, API, and dashboard).</p>
+            <p class="project-line">
+              <span class="project-label">Stack</span> Python, FastAPI, SQLModel, Alembic, PostgreSQL, Next.js/React,
+              and Docker Compose.
+            </p>
+            <p class="project-line">
+              <span class="project-label">Outcome</span> End-to-end pipeline with API, dashboard, backend test suite,
+              and CI.
+            </p>
           </li>
           <li class="project-item">
-            <p class="project-head">
-              <strong>Content-Scour</strong>
-              <a href="https://github.com/mhenrique94/content-scour" target="_blank" rel="noreferrer">Repository</a>
+            <div class="project-head">
+              <h3>OpenCode Portal</h3>
+              <a href="https://github.com/mhenrique94/opencode-portal" target="_blank" rel="noreferrer">OpenCode Portal repository</a>
+            </div>
+            <p class="project-line">
+              <span class="project-label">Project</span> Open-source Python standard-library CLI (zero external
+              dependencies) that connects a local chat interface to a remote OpenCode instance over HTTP to list and
+              create sessions, send prompts, and handle permission and form approvals. Includes single-use token
+              pairing, restricted file permissions, per-chat FIFO queuing, isolated session state, path validation, and
+              a doctor diagnostic command.
             </p>
-            <p class="project-line"><span class="project-label">Project</span> Python solution focused on AI-assisted content creation and curation workflows.</p>
-            <p class="project-line"><span class="project-label">Stack</span> Python and content automation routines.</p>
-            <p class="project-line"><span class="project-label">Outcome</span> Foundation to speed up drafting and quality review with AI support.</p>
+            <p class="project-line">
+              <span class="project-label">Stack</span> Python (standard library), HTTP/REST, and GitHub Actions.
+            </p>
+            <p class="project-line">
+              <span class="project-label">Outcome</span> Operational tool with automated unit/E2E tests and CI.
+            </p>
           </li>
         </ul>
       </section>
@@ -221,18 +573,36 @@
       <section class="block" data-lang="pt">
         <h2>Formação acadêmica</h2>
         <ul>
-          <li>Análise e Desenvolvimento de Sistemas (CST), Descomplica/UniAmérica (2022 - 2024)</li>
-          <li>Bacharelado em Engenharia de Produção, Centro Universitário FMU (2017 - 2021)</li>
-          <li>Intercâmbio (Ciência sem Fronteiras), California State University Northridge (2015 - 2016)</li>
+          <li>Análise e Desenvolvimento de Sistemas (CST), Descomplica/UniAmérica (2022 – 2024)</li>
+          <li>Bacharelado em Engenharia de Produção, Centro Universitário FMU (2017 – 2021)</li>
+          <li>Intercâmbio (Ciência sem Fronteiras), California State University Northridge (2015 – 2016)</li>
+          <li>Técnico em Informática, Etec Votorantim (2010 – 2011)</li>
         </ul>
       </section>
 
       <section class="block" data-lang="en">
         <h2>Education</h2>
         <ul>
-          <li>Technology Degree in Systems Analysis and Development, Descomplica/UniAmerica (2022 - 2024)</li>
-          <li>Bachelor's Degree in Production Engineering, FMU University Center (2017 - 2021)</li>
-          <li>Exchange Program (Science Without Borders), California State University Northridge (2015 - 2016)</li>
+          <li>Technology Degree in Systems Analysis and Development, Descomplica/UniAmerica (2022 – 2024)</li>
+          <li>Bachelor's Degree in Production Engineering, FMU University Center (2017 – 2021)</li>
+          <li>Exchange Program (Science Without Borders), California State University Northridge (2015 – 2016)</li>
+          <li>Technical Degree in Information Technology, Etec Votorantim (2010 – 2011)</li>
+        </ul>
+      </section>
+
+      <section class="block" data-lang="pt">
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Português — Nativo</li>
+          <li>Inglês — Técnico/profissional (B2)</li>
+        </ul>
+      </section>
+
+      <section class="block" data-lang="en">
+        <h2>Languages</h2>
+        <ul>
+          <li>Portuguese — Native</li>
+          <li>English — Technical/professional (B2)</li>
         </ul>
       </section>
     </main>
