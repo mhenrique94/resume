@@ -133,16 +133,27 @@ li {
 
 .contact {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  align-items: center;
+  flex-direction: column;
+  gap: 8px;
   margin: 0 0 32px;
   color: var(--muted);
   font-size: 0.98rem;
 }
 
-.contact span[aria-hidden="true"] {
-  color: var(--line);
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  align-items: baseline;
+}
+
+.contact-products {
+  font-size: 0.94rem;
+}
+
+.contact-label {
+  color: var(--muted);
+  font-weight: 500;
 }
 
 .contact a {
@@ -150,6 +161,11 @@ li {
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: border-color 180ms ease, color 180ms ease;
+}
+
+.contact-products a {
+  color: var(--accent);
+  border-bottom-color: rgba(31, 58, 86, 0.25);
 }
 
 .contact a:hover,
@@ -190,14 +206,18 @@ li {
   margin: 10px 0 12px;
 }
 
-.job-summary a {
+.block p a,
+.job li a {
   color: var(--accent);
   text-decoration: none;
   border-bottom: 1px solid rgba(31, 58, 86, 0.25);
+  transition: border-color 180ms ease;
 }
 
-.job-summary a:hover,
-.job-summary a:focus-visible {
+.block p a:hover,
+.block p a:focus-visible,
+.job li a:hover,
+.job li a:focus-visible {
   border-bottom-color: var(--accent);
 }
 
@@ -334,11 +354,20 @@ button:focus-visible {
   }
 
   .contact {
-    gap: 8px;
+    gap: 10px;
   }
 
-  .contact span[aria-hidden="true"] {
-    display: none;
+  .contact-row {
+    gap: 6px 16px;
+  }
+
+  .contact-products {
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  .contact-label {
+    width: 100%;
   }
 
   .project-head {
