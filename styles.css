@@ -24,7 +24,8 @@ body {
   line-height: 1.72;
 }
 
-.sr-only {
+.sr-only,
+.lang-input {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -116,18 +117,6 @@ li {
   align-self: flex-start;
   border: 1px solid var(--line);
   background: var(--surface);
-}
-
-.lang-input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
 }
 
 .lang-button {
@@ -450,8 +439,10 @@ li + li {
 }
 
 .project-head a {
-  padding: 10px 9px;
-  margin: -10px -9px;
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
   color: var(--accent);
   text-decoration-line: underline;
   text-decoration-thickness: 1px;

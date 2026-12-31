@@ -7,9 +7,7 @@
       title: "Marcelo Henrique da Silva | Engenheiro de Software Full-stack",
       description:
         "Engenheiro de software full-stack na Buser, fundador da Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js e IA aplicada em produção.",
-      ogTitle: "Marcelo Henrique da Silva | Engenheiro de Software Full-stack",
-      ogDescription:
-        "Engenheiro de software full-stack na Buser, fundador da Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js e IA aplicada em produção.",
+      imageAlt: "Marcelo Henrique da Silva — Engenheiro de Software Full-stack",
       ogLocale: "pt_BR",
       switchLabel: "Seletor de idioma",
       contactLabel: "Contato e links",
@@ -22,9 +20,7 @@
       title: "Marcelo Henrique da Silva | Full-stack Software Engineer",
       description:
         "Full-stack software engineer at Buser, founder of Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js and applied AI in production.",
-      ogTitle: "Marcelo Henrique da Silva | Full-stack Software Engineer",
-      ogDescription:
-        "Full-stack software engineer at Buser, founder of Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js and applied AI in production.",
+      imageAlt: "Marcelo Henrique da Silva — Full-stack Software Engineer",
       ogLocale: "en_US",
       switchLabel: "Language switcher",
       contactLabel: "Contact and links",
@@ -152,11 +148,13 @@
     document.documentElement.lang = copy.langAttr;
     document.title = copy.title;
     setMeta('meta[name="description"]', copy.description);
-    setMeta('meta[property="og:title"]', copy.ogTitle);
-    setMeta('meta[property="og:description"]', copy.ogDescription);
+    setMeta('meta[property="og:title"]', copy.title);
+    setMeta('meta[property="og:description"]', copy.description);
     setMeta('meta[property="og:locale"]', copy.ogLocale);
-    setMeta('meta[name="twitter:title"]', copy.ogTitle);
-    setMeta('meta[name="twitter:description"]', copy.ogDescription);
+    setMeta('meta[property="og:image:alt"]', copy.imageAlt);
+    setMeta('meta[name="twitter:title"]', copy.title);
+    setMeta('meta[name="twitter:description"]', copy.description);
+    setMeta('meta[name="twitter:image:alt"]', copy.imageAlt);
 
     if (switcher) {
       switcher.setAttribute("aria-label", copy.switchLabel);

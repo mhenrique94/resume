@@ -60,7 +60,9 @@ components:
     padding: "40px 44px"
   lang-button:
     textColor: "{colors.slate-muted}"
-    typography: "{typography.label}"
+    fontSize: "0.82rem"
+    fontWeight: 500
+    letterSpacing: "0.08em"
     rounded: "{rounded.none}"
     padding: "0 14px"
   lang-button-hover:
@@ -163,10 +165,10 @@ Estrutura de camadas suaves: o fundo é o papel Areia de Papel com dois washes r
 
 ## Shapes
 
-Forma dominante: retângulos retos e degraus editoriais. Não há `border-radius` em nenhum componente; o seletor de idioma declara explicitamente `border-radius: 0`, e folha, cartões de projeto, divisores e botões permanecem com cantos vivos. A separação vem de bordas sólidas de 1px em Areia e de um gradiente vertical sutil nos cartões. O anel de foco é um contorno externo de 2px em Tinta Marinho com `outline-offset: 2px`. Sem clipping, sem ornamentos, sem pills.
+Forma dominante: retângulos retos e degraus editoriais. Não há `border-radius` nos componentes estruturais (folha, cartões de projeto, divisores e botões permanecem com cantos vivos; o seletor de idioma declara explicitamente `border-radius: 0`). A única exceção editorial são os marcadores circulares de 9px (`border-radius: 50%`) da linha do tempo de cargos em `.role-entry::before`. A separação vem de bordas sólidas de 1px em Areia e de um gradiente vertical sutil nos cartões. O anel de foco é um contorno externo de 2px em Tinta Marinho com `outline-offset: 2px`. Sem clipping, sem ornamentos, sem pills.
 
 ### Named Rules
-**The Square Corner Rule.** Cantos são sempre retos (0px); nada de pills, chips arredondados ou cantos suavizados.
+**The Square Corner Rule.** Cantos de componentes são sempre retos (0px); nada de pills, chips arredondados ou cantos suavizados (exceção única: marcadores circulares de 9px na linha do tempo de cargos).
 
 **The Hairline Rule.** Divisores e contornos usam 1px sólido em Areia; nunca sombras internas ou bordas grossas.
 
@@ -193,7 +195,7 @@ Forma dominante: retângulos retos e degraus editoriais. Não há `border-radius
 ### Do:
 - **Do** manter o papel quente como base (`#f6f4f0`) e a folha em Marfim (`#fffdfa`), separados por hairline Areia (`#d9d3c8`).
 - **Do** usar Tinta Marinho (`#1f3a56`) apenas em estrutura e ação: `h2`, links de contato e projeto, botão de copiar e-mail, estado ativo do idioma, rótulos e foco.
-- **Do** preservar cantos retos (0px) e bordas de 1px em todos os componentes.
+- **Do** preservar cantos retos (0px) e bordas de 1px em todos os componentes estruturais (exceção: marcadores circulares de 9px na `role-timeline`).
 - **Do** manter a hierarquia tipográfica contida: `h2` em caixa alta e 1.06rem com tracking 0.075em, corpo 1rem com entrelinha 1.72 e medida de 60ch no texto corrido.
 - **Do** concentrar a elevação na folha (`0 18px 42px rgba(15, 23, 42, 0.06)`) em desktop e tablet; no mobile nada recebe elevação.
 - **Do** respeitar o anel de foco de 2px em Tinta Marinho com offset de 2px, manter alvos de toque ≥44px e desligar movimento sob `prefers-reduced-motion`.
@@ -202,6 +204,6 @@ Forma dominante: retângulos retos e degraus editoriais. Não há `border-radius
 - **Don't** parecer template de banco de currículos: sem colunas densas, tabelas de experiência ou excesso de caixas aninhadas.
 - **Don't** adotar estética de startup/marketing: sem gradientes saturados, botões coloridos, badges ou linguagem promocional.
 - **Don't** transformar o currículo em portfólio criativo chamativo: sem animações vistosas, tipografia decorativa ou efeitos que competem com o texto.
-- **Don't** usar `border-radius` em nenhum componente nem pills/chips arredondados.
+- **Don't** usar `border-radius` em componentes estruturais nem pills/chips arredondados (a única exceção são os marcadores de 9px da `role-timeline`).
 - **Don't** usar branco puro como fundo da página ou da folha; o branco puro se limita ao topo do gradiente dos cartões e ao texto sobre a tinta.
 - **Don't** adicionar sombras dentro da folha; a separação interna é feita por hairlines Areia.

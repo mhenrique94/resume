@@ -25,7 +25,7 @@ Visitado em desktop e celular, frequentemente em paralelo ao LinkedIn e ao GitHu
 ## Capabilities and Constraints
 
 - Site estático de página única em HTML, CSS e JavaScript, sem etapa de build.
-- Bilíngue PT/EN com detecção inicial via `navigator.language`, alternância sem depender de JS (radios + CSS `:has()`) e persistência no navegador (`localStorage` protegido com `try/catch`).
+- Bilíngue PT/EN com inglês como padrão no HTML/sem JS (`#lang-en`), detecção inicial via `navigator.language` (idiomas não reconhecidos caem em PT com JS), alternância sem depender de JS (radios + CSS `:has()`) e persistência no navegador (`localStorage` protegido com `try/catch`).
 - Publicado no GitHub Pages via GitHub Actions, domínio próprio `marcelos.dev` (CNAME).
 - Canais de contato: email `mhenrique94@outlook.com`, LinkedIn (`linkedin.com/in/marcelohsilva`), GitHub (`github.com/mhenrique94`), estúdio (`manivasoftware.com.br`) e produto (`helpmed.app`).
 - O conteúdo atual de `index.html` (alinhado com `origin/main` em produção: resumo, competências, Buser em timeline, Maniva Software, HEINEKEN, Syngenta, Stony Brook, projetos HelpMed/JobScouter/OpenCode Portal, formação com Etec Votorantim e idiomas) é a fonte de verdade; não inventar dados, números, depoimentos ou credenciais.
