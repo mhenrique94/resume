@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T00:46:21-03:00",
+  "generatedAt": "2026-12-31T10:36:41-03:00",
   "title": "Design System: Currículo Marcelo Henrique da Silva",
   "extensions": {
     "colorMeta": {
@@ -196,12 +196,7 @@
       {
         "name": "sheet-ambient",
         "value": "0 18px 42px rgba(15, 23, 42, 0.06)",
-        "purpose": "Sombra ambiente da folha principal em desktop e tablet."
-      },
-      {
-        "name": "switch-float",
-        "value": "0 10px 24px rgba(15, 23, 42, 0.12)",
-        "purpose": "Sombra do seletor de idioma fixo no canto inferior direito no mobile."
+        "purpose": "Sombra ambiente da folha principal em desktop e tablet; no mobile <=720px a folha perde sombra e borda."
       }
     ],
     "motion": [
@@ -238,23 +233,36 @@
       "refersTo": "lang-button",
       "description": "Seletor segmentado PT/EN com radios nativos ocultos e labels de 44px; estado ativo em tinta marinho, no fluxo do herói em todos os breakpoints.",
       "html": "<div class=\"ds-lang-switch\" role=\"radiogroup\" aria-label=\"Seletor de idioma\"><input type=\"radio\" name=\"ds-lang\" id=\"ds-lang-pt\" value=\"pt\" class=\"ds-lang-input\" checked><label class=\"ds-lang-button\" for=\"ds-lang-pt\">PT</label><input type=\"radio\" name=\"ds-lang\" id=\"ds-lang-en\" value=\"en\" class=\"ds-lang-input\"><label class=\"ds-lang-button\" for=\"ds-lang-en\">EN</label></div>",
-      "css": ".ds-lang-switch { display: inline-flex; gap: 0; border: 1px solid #d9d3c8; background: #fffdfa; }\n.ds-lang-input { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }\n.ds-lang-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 14px; border: 0; border-left: 1px solid #d9d3c8; border-radius: 0; background: transparent; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.82rem; line-height: 1.72; letter-spacing: 0.08em; font-weight: 500; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }\n.ds-lang-button:first-of-type { border-left: 0; }\n.ds-lang-button:hover, .ds-lang-button:focus-visible { background: #e8eef5; color: #1f3a56; }\n#ds-lang-pt:checked + .ds-lang-button, #ds-lang-en:checked + .ds-lang-button { background: #1f3a56; color: #ffffff; }\n.ds-lang-input:focus-visible + .ds-lang-button { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+      "css": ".ds-lang-switch { display: inline-flex; gap: 0; border: 1px solid #d9d3c8; background: #fffdfa; }\n.ds-lang-input { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }\n.ds-lang-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 14px; border: 0; border-left: 1px solid #d9d3c8; border-radius: 0; background: transparent; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.82rem; line-height: 1.72; letter-spacing: 0.08em; font-weight: 500; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }\n.ds-lang-button:first-of-type { border-left: 0; }\n.ds-lang-button:hover { background: #e8eef5; color: #1f3a56; }\n#ds-lang-pt:checked + .ds-lang-button, #ds-lang-en:checked + .ds-lang-button { background: #1f3a56; color: #ffffff; }\n.ds-lang-input:focus-visible + .ds-lang-button { outline: 2px solid #1f3a56; outline-offset: 2px; position: relative; z-index: 1; }"
     },
     {
       "name": "Language Button (Inactive)",
       "kind": "button",
       "refersTo": "lang-button",
-      "description": "Label de 44px de um radio de idioma inativo, com hover em névoa azulada.",
+      "description": "Label de 44px de um radio de idioma inativo, com hover em névoa azulada e foco em anel de 2px.",
       "html": "<label class=\"ds-lang-button\" for=\"ds-lang-pt\">PT</label>",
-      "css": ".ds-lang-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 14px; border: 1px solid #d9d3c8; border-radius: 0; background: #fffdfa; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.82rem; line-height: 1.72; letter-spacing: 0.08em; font-weight: 500; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }\n.ds-lang-button:hover, .ds-lang-button:focus-visible { background: #e8eef5; color: #1f3a56; }\n.ds-lang-button:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+      "css": ".ds-lang-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 14px; border: 1px solid #d9d3c8; border-radius: 0; background: transparent; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.82rem; line-height: 1.72; letter-spacing: 0.08em; font-weight: 500; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }\n.ds-lang-button:hover { background: #e8eef5; color: #1f3a56; }\n.ds-lang-button:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
     },
     {
       "name": "Contact Link",
       "kind": "custom",
-      "refersTo": "page-sheet",
       "description": "Link primário da barra de contato em tinta marinho com sublinhado persistente e alvo de 44px; link secundário (GitHub) em ardósia.",
       "html": "<a class=\"ds-contact-link\" href=\"mailto:mhenrique94@outlook.com\">mhenrique94@outlook.com</a>",
-      "css": ".ds-contact-link { display: inline-flex; align-items: center; min-height: 44px; color: #1f3a56; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.98rem; line-height: 1.72; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.35); transition: text-decoration-color 180ms ease, color 180ms ease; }\n.ds-contact-link:hover, .ds-contact-link:focus-visible { text-decoration-color: #1f3a56; color: #1f3a56; }\n.ds-contact-link:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+      "css": ".ds-contact-link { display: inline-flex; align-items: center; min-height: 44px; color: #1f3a56; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.98rem; line-height: 1.72; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.35); transition: text-decoration-color 180ms ease, color 180ms ease; }\n.ds-contact-link:hover, .ds-contact-link:focus-visible { text-decoration-color: #1f3a56; color: #1f3a56; }\n.ds-contact-link:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }\n.ds-contact-link.ds-contact-secondary { color: #586270; text-decoration-color: rgba(88, 98, 112, 0.45); }"
+    },
+    {
+      "name": "Copy Email Button",
+      "kind": "button",
+      "description": "Botão retangular de contorno areia que copia o e-mail e confirma numa região viva; hover em névoa azulada.",
+      "html": "<button type=\"button\" class=\"ds-copy-email\">Copiar e-mail</button>",
+      "css": ".ds-copy-email { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 10px; border: 1px solid #d9d3c8; border-radius: 0; background: transparent; color: #1f3a56; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; cursor: pointer; transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease; }\n.ds-copy-email:hover, .ds-copy-email:focus-visible { background: #e8eef5; border-color: #1f3a56; }\n.ds-copy-email:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+    },
+    {
+      "name": "Role Timeline",
+      "kind": "custom",
+      "description": "Linha vertical de 1px em areia com marcadores circulares de 9px (única exceção ao canto reto); cargo atual preenchido em tinta marinho, anteriores vazados.",
+      "html": "<ol class=\"ds-role-timeline\"><li class=\"ds-role-entry ds-is-current\"><h4 class=\"ds-role-title\">Tech Lead</h4></li><li class=\"ds-role-entry\"><h4 class=\"ds-role-title\">Desenvolvedor Full-stack</h4></li></ol>",
+      "css": ".ds-role-timeline { list-style: none; position: relative; margin: 14px 0 0; padding: 0 0 0 20px; }\n.ds-role-timeline::before { content: \"\"; position: absolute; left: 4px; top: 9px; bottom: 9px; width: 1px; background: #d9d3c8; }\n.ds-role-entry { position: relative; }\n.ds-role-entry + .ds-role-entry { margin-top: 22px; }\n.ds-role-entry::before { content: \"\"; position: absolute; left: -20px; top: 9px; width: 9px; height: 9px; border-radius: 50%; background: #fffdfa; border: 1.5px solid #586270; }\n.ds-role-entry.ds-is-current::before { background: #1f3a56; border-color: #1f3a56; }\n.ds-role-title { margin: 0; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1.08rem; font-weight: 500; }"
     },
     {
       "name": "Section Block",
@@ -262,31 +270,37 @@
       "refersTo": "section-heading",
       "description": "Bloco editorial com hairline inferior, título em caixa alta e entrada fade-up.",
       "html": "<section class=\"ds-section-block\"><h2 class=\"ds-section-heading\">Resumo profissional</h2><p class=\"ds-section-body\">Desenvolvedor Full-stack com trajetória sólida no ecossistema Python (Django e FastAPI) e JavaScript (Vue.js).</p></section>",
-      "css": ".ds-section-block { margin: 32px 0; padding-bottom: 24px; border-bottom: 1px solid #d9d3c8; animation: ds-fade-up 400ms ease both; }\n.ds-section-heading { margin: 0 0 16px; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1.06rem; font-weight: 600; line-height: 1.72; text-transform: uppercase; letter-spacing: 0.075em; color: #1f3a56; }\n.ds-section-body { margin: 0; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1rem; line-height: 1.72; color: #273140; }\n@keyframes ds-fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }\n@media (prefers-reduced-motion: reduce) { .ds-section-block { animation: none; } }"
+      "css": ".ds-section-block { margin: 32px 0; padding-bottom: 24px; border-bottom: 1px solid #d9d3c8; animation: ds-fade-up 400ms ease both; }\n.ds-section-heading { margin: 0 0 16px; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1.06rem; font-weight: 600; line-height: 1.72; text-transform: uppercase; letter-spacing: 0.075em; color: #1f3a56; }\n.ds-section-body { margin: 0; max-width: 60ch; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1rem; line-height: 1.72; color: #273140; text-wrap: pretty; }\n@keyframes ds-fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }\n@media (prefers-reduced-motion: reduce) { .ds-section-block { animation: none; } }"
     },
     {
       "name": "Project Card",
       "kind": "card",
       "refersTo": "project-card",
-      "description": "Cartão retangular de projeto com gradiente sutil, borda areia e rótulos internos.",
+      "description": "Cartão retangular de projeto com gradiente sutil, borda areia e rótulos internos; empilha no mobile <=720px.",
       "html": "<article class=\"ds-project-card\"><div class=\"ds-project-head\"><strong>HelpMed</strong><a class=\"ds-project-link\" href=\"https://helpmed.app/\">Site</a></div><p class=\"ds-project-line\"><span class=\"ds-project-label\">Projeto</span>Plataforma de pesquisa médica com IA.</p><p class=\"ds-project-line\"><span class=\"ds-project-label\">Stack</span>Nuxt 3, Django, Supabase e Docker.</p></article>",
-      "css": ".ds-project-card { padding: 20px; border: 1px solid #d9d3c8; border-radius: 0; background: linear-gradient(180deg, #ffffff 0%, #faf8f3 100%); font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; }\n.ds-project-head { margin: 0 0 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: #1b2129; font-size: 1rem; }\n.ds-project-link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; color: #1f3a56; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.25); white-space: nowrap; font-size: 0.9rem; letter-spacing: 0.03em; transition: text-decoration-color 180ms ease; }\n.ds-project-link:hover, .ds-project-link:focus-visible { text-decoration-color: #1f3a56; }\n.ds-project-link:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }\n.ds-project-line { margin: 6px 0; color: #586270; font-size: 1rem; line-height: 1.72; }\n.ds-project-label { display: inline-block; min-width: 84px; margin-right: 8px; color: #1f3a56; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight: 600; }"
+      "css": ".ds-project-card { padding: 20px; border: 1px solid #d9d3c8; border-radius: 0; background: linear-gradient(180deg, #ffffff 0%, #faf8f3 100%); font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; }\n.ds-project-head { margin: 0 0 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: #1b2129; font-size: 1rem; }\n.ds-project-link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; color: #1f3a56; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.25); white-space: nowrap; font-size: 0.9rem; letter-spacing: 0.03em; transition: text-decoration-color 180ms ease; }\n.ds-project-link:hover, .ds-project-link:focus-visible { text-decoration-color: #1f3a56; }\n.ds-project-link:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }\n.ds-project-line { margin: 6px 0; color: #586270; font-size: 1rem; line-height: 1.72; max-width: 72ch; }\n.ds-project-label { display: inline-block; min-width: 84px; margin-right: 8px; color: #1f3a56; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight: 600; }\n@media (max-width: 720px) { .ds-project-head { flex-direction: column; align-items: flex-start; gap: 4px; } .ds-project-card { padding: 16px; } .ds-project-label { min-width: 76px; } }"
     },
     {
       "name": "Page Sheet",
       "kind": "custom",
       "refersTo": "page-sheet",
-      "description": "Folha central de leitura em marfim, com borda areia e sombra ambiente larga.",
+      "description": "Folha central de leitura em marfim, com borda areia e sombra ambiente larga; no mobile <=720px perde borda, sombra e fundo.",
       "html": "<main class=\"ds-page-sheet\"><h1 class=\"ds-page-title\">Marcelo Henrique da Silva</h1><p class=\"ds-page-role\">Desenvolvedor Full-stack | Especialista em Python e Vue.js</p></main>",
-      "css": ".ds-page-sheet { width: min(980px, 92vw); margin: 48px auto 64px; padding: 40px 44px; border: 1px solid #d9d3c8; border-radius: 0; background: #fffdfa; color: #1b2129; box-shadow: 0 18px 42px rgba(15, 23, 42, 0.06); font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; line-height: 1.72; }\n.ds-page-title { margin: 0; font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.012em; }\n.ds-page-role { margin: 12px 0 0; color: #586270; font-size: 1rem; font-weight: 500; }"
+      "css": ".ds-page-sheet { width: min(980px, 92vw); margin: 48px auto 64px; padding: 40px 44px; border: 1px solid #d9d3c8; border-radius: 0; background: #fffdfa; color: #1b2129; box-shadow: 0 18px 42px rgba(15, 23, 42, 0.06); font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; line-height: 1.72; }\n.ds-page-title { margin: 0; font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.012em; }\n.ds-page-role { margin: 12px 0 0; color: #586270; font-size: 1rem; font-weight: 500; }\n@media (max-width: 720px) { .ds-page-sheet { margin: 16px auto 32px; padding: 24px 20px 32px; border: 0; box-shadow: none; background: transparent; } }"
+    },
+    {
+      "name": "Closing Contact Block",
+      "kind": "card",
+      "description": "Último bloco da folha com linha de contato sem rótulo nem borda própria e link 'Voltar ao topo' com hairline superior.",
+      "html": "<section class=\"ds-closing-block\"><p class=\"ds-closing-note\">Entre em contato por e-mail ou LinkedIn.</p><div class=\"ds-closing-row\"><a class=\"ds-contact-link\" href=\"mailto:mhenrique94@outlook.com\">mhenrique94@outlook.com</a></div><p class=\"ds-back-to-top\"><a href=\"#top\">Voltar ao topo</a></p></section>",
+      "css": ".ds-closing-block { margin: 32px 0 0; padding-bottom: 0; border-bottom: 0; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; }\n.ds-closing-note { margin: 0; color: #273140; font-size: 1rem; line-height: 1.72; }\n.ds-closing-row { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; margin: 12px 0 0; }\n.ds-back-to-top { margin: 32px 0 0; padding-top: 16px; border-top: 1px solid #d9d3c8; }\n.ds-back-to-top a { display: inline-flex; align-items: center; min-height: 44px; color: #1f3a56; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.5); }\n.ds-back-to-top a:hover, .ds-back-to-top a:focus-visible { text-decoration-color: #1f3a56; }\n.ds-back-to-top a:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
     },
     {
       "name": "Focus Ring",
       "kind": "custom",
-      "refersTo": "lang-button",
-      "description": "Anel de foco compartilhado por links e botões.",
+      "description": "Anel de foco compartilhado por links e botões em todos os estados interativos.",
       "html": "<a class=\"ds-focus-target\" href=\"https://github.com/mhenrique94\">GitHub</a>",
-      "css": ".ds-focus-target { display: inline-flex; align-items: center; min-height: 44px; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(88, 98, 112, 0.45); }\n.ds-focus-target:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; color: #1f3a56; text-decoration-color: #1f3a56; }\n.ds-focus-target:hover { color: #1f3a56; text-decoration-color: #1f3a56; }"
+      "css": ".ds-focus-target { display: inline-flex; align-items: center; min-height: 44px; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(88, 98, 112, 0.45); }\n.ds-focus-target:hover { color: #1f3a56; text-decoration-color: #1f3a56; }\n.ds-focus-target:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; color: #1f3a56; }"
     }
   ],
   "narrative": {
@@ -322,7 +336,7 @@
       },
       {
         "name": "The Square Corner Rule",
-        "body": "Cantos são sempre retos (0px); nada de pills, chips arredondados ou cantos suavizados.",
+        "body": "Cantos de componentes são sempre retos (0px); nada de pills, chips arredondados ou cantos suavizados (exceção única: marcadores circulares de 9px na linha do tempo de cargos).",
         "section": "shapes"
       },
       {
@@ -334,7 +348,7 @@
     "dos": [
       "Do manter o papel quente como base (`#f6f4f0`) e a folha em Marfim (`#fffdfa`), separados por hairline Areia (`#d9d3c8`).",
       "Do usar Tinta Marinho (`#1f3a56`) apenas em estrutura e ação: `h2`, links de contato e projeto, botão de copiar e-mail, estado ativo do idioma, rótulos e foco.",
-      "Do preservar cantos retos (0px) e bordas de 1px em todos os componentes.",
+      "Do preservar cantos retos (0px) e bordas de 1px em todos os componentes estruturais (exceção: marcadores circulares de 9px na `role-timeline`).",
       "Do manter a hierarquia tipográfica contida: `h2` em caixa alta e 1.06rem com tracking 0.075em, corpo 1rem com entrelinha 1.72 e medida de 60ch no texto corrido.",
       "Do concentrar a elevação na folha (`0 18px 42px rgba(15, 23, 42, 0.06)`) em desktop e tablet; no mobile nada recebe elevação.",
       "Do respeitar o anel de foco de 2px em Tinta Marinho com offset de 2px, manter alvos de toque ≥44px e desligar movimento sob `prefers-reduced-motion`."
@@ -343,7 +357,7 @@
       "Don't parecer template de banco de currículos: sem colunas densas, tabelas de experiência ou excesso de caixas aninhadas.",
       "Don't adotar estética de startup/marketing: sem gradientes saturados, botões coloridos, badges ou linguagem promocional.",
       "Don't transformar o currículo em portfólio criativo chamativo: sem animações vistosas, tipografia decorativa ou efeitos que competem com o texto.",
-      "Don't usar `border-radius` em nenhum componente nem pills/chips arredondados.",
+      "Don't usar `border-radius` em componentes estruturais nem pills/chips arredondados (a única exceção são os marcadores de 9px da `role-timeline`).",
       "Don't usar branco puro como fundo da página ou da folha; o branco puro se limita ao topo do gradiente dos cartões e ao texto sobre a tinta.",
       "Don't adicionar sombras dentro da folha; a separação interna é feita por hairlines Areia."
     ]
@@ -351,6 +365,6 @@
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "175a6da2cf48ba153f636c1c8176f123857dc9c9ef37b97f04d09dac7ee83d4b"
+    "digest": "69f8f035c181324176fe89ebb4473be05664023592360961152c985fbed3db54"
   }
 }
