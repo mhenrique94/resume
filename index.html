@@ -15,6 +15,7 @@
       content="Full-stack software engineer at Buser, founder of Maniva Software (HelpMed). Python, Django, FastAPI, Vue.js and applied AI in production."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://marcelos.dev/" />
     <meta property="og:image" content="https://marcelos.dev/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -36,6 +37,14 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <noscript>
+      <style>
+        .copy-email,
+        .copy-status {
+          display: none;
+        }
+      </style>
+    </noscript>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -81,7 +90,8 @@
     </script>
   </head>
   <body>
-    <main class="page">
+    <div id="lang-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+    <main class="page" id="top">
       <header class="hero">
         <div>
           <h1>Marcelo Henrique da Silva</h1>
@@ -97,23 +107,36 @@
           <p class="location" data-lang="en">São Paulo, Brazil</p>
         </div>
 
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button type="button" id="btn-pt" data-set-lang="pt" aria-pressed="false">PT</button>
-          <button type="button" id="btn-en" data-set-lang="en" aria-pressed="true">EN</button>
+        <div class="lang-switch" role="radiogroup" aria-label="Language switcher">
+          <input type="radio" name="lang" id="lang-pt" value="pt" class="lang-input" />
+          <label class="lang-button" for="lang-pt">PT</label>
+          <input type="radio" name="lang" id="lang-en" value="en" class="lang-input" checked />
+          <label class="lang-button" for="lang-en">EN</label>
         </div>
       </header>
 
       <section class="contact" aria-label="Contact and links">
-        <div class="contact-row contact-primary">
-          <a href="mailto:mhenrique94@outlook.com">mhenrique94@outlook.com</a>
-          <a href="https://linkedin.com/in/marcelohsilva" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/mhenrique94" target="_blank" rel="noreferrer">GitHub</a>
+        <div class="contact-group">
+          <p class="contact-label" data-lang="pt">Contato</p>
+          <p class="contact-label" data-lang="en">Contact</p>
+          <div class="contact-row">
+            <a class="contact-primary" href="mailto:mhenrique94@outlook.com">mhenrique94@outlook.com</a>
+            <button type="button" class="copy-email" data-copy-email="mhenrique94@outlook.com">
+              <span data-lang="pt">Copiar e-mail</span>
+              <span data-lang="en">Copy email</span>
+            </button>
+            <span class="copy-status" role="status" aria-live="polite"></span>
+            <a class="contact-primary" href="https://linkedin.com/in/marcelohsilva" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="contact-secondary" href="https://github.com/mhenrique94" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
         </div>
-        <div class="contact-row contact-products">
-          <span class="contact-label" data-lang="pt">Estúdio &amp; produto</span>
-          <span class="contact-label" data-lang="en">Studio &amp; product</span>
-          <a href="https://manivasoftware.com.br" target="_blank" rel="noreferrer">manivasoftware.com.br</a>
-          <a href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>
+        <div class="contact-group contact-products">
+          <p class="contact-label" data-lang="pt">Estúdio &amp; produto</p>
+          <p class="contact-label" data-lang="en">Studio &amp; product</p>
+          <div class="contact-row">
+            <a class="contact-primary" href="https://manivasoftware.com.br" target="_blank" rel="noreferrer">manivasoftware.com.br</a>
+            <a class="contact-primary" href="https://helpmed.app" target="_blank" rel="noreferrer">helpmed.app</a>
+          </div>
         </div>
       </section>
 
@@ -604,6 +627,33 @@
           <li>Portuguese — Native</li>
           <li>English — Technical/professional (B2)</li>
         </ul>
+      </section>
+
+      <section class="block contact-end">
+        <h2>
+          <span data-lang="pt">Contato</span>
+          <span data-lang="en">Contact</span>
+        </h2>
+        <p class="contact-end-note" data-lang="pt">Entre em contato por e-mail ou LinkedIn.</p>
+        <p class="contact-end-note" data-lang="en">Get in touch by email or LinkedIn.</p>
+        <div class="contact contact-end-links">
+          <div class="contact-row">
+            <a class="contact-primary" href="mailto:mhenrique94@outlook.com">mhenrique94@outlook.com</a>
+            <button type="button" class="copy-email" data-copy-email="mhenrique94@outlook.com">
+              <span data-lang="pt">Copiar e-mail</span>
+              <span data-lang="en">Copy email</span>
+            </button>
+            <span class="copy-status" role="status" aria-live="polite"></span>
+            <a class="contact-primary" href="https://linkedin.com/in/marcelohsilva" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="contact-secondary" href="https://github.com/mhenrique94" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <p class="back-to-top">
+          <a href="#top">
+            <span data-lang="pt">Voltar ao topo</span>
+            <span data-lang="en">Back to top</span>
+          </a>
+        </p>
       </section>
     </main>
 
