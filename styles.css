@@ -32,6 +32,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--line);
   box-shadow: 0 18px 42px rgba(15, 23, 42, 0.06);
+  overflow-wrap: break-word;
 }
 
 .hero {
@@ -175,6 +176,31 @@ li {
   color: #273140;
 }
 
+.block > p + p {
+  margin-top: 12px;
+}
+
+.job + .job {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.block .job-summary {
+  margin: 10px 0 12px;
+}
+
+.job-summary a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(31, 58, 86, 0.25);
+}
+
+.job-summary a:hover,
+.job-summary a:focus-visible {
+  border-bottom-color: var(--accent);
+}
+
 ul {
   margin: 0;
   padding-left: 20px;
@@ -208,6 +234,11 @@ li + li {
   justify-content: space-between;
   align-items: baseline;
   gap: 12px;
+}
+
+.project-head h3 {
+  font-size: 1.02rem;
+  font-weight: 600;
 }
 
 .project-head a {
@@ -247,7 +278,7 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
-[data-lang="en"] {
+[data-lang="pt"] {
   display: none;
 }
 
