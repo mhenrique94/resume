@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T00:46:21-03:00",
+  "title": "Design System: Currículo Marcelo Henrique da Silva",
+  "extensions": {
+    "colorMeta": {
+      "accent-navy": {
+        "role": "primary",
+        "displayName": "Tinta Marinho",
+        "canonical": "#1f3a56",
+        "tonalRamp": [
+          "#020c18",
+          "#102336",
+          "#213c59",
+          "#3c5875",
+          "#577494",
+          "#7492b3",
+          "#a4bad2",
+          "#e5f0fc"
+        ]
+      },
+      "accent-wash": {
+        "role": "secondary",
+        "displayName": "Névoa Azulada",
+        "canonical": "#e8eef5",
+        "tonalRamp": [
+          "#090b0e",
+          "#1f2226",
+          "#363b40",
+          "#51565c",
+          "#6d7278",
+          "#8a9096",
+          "#b4b8bc",
+          "#eceff1"
+        ]
+      },
+      "paper-sand": {
+        "role": "neutral",
+        "displayName": "Areia de Papel",
+        "canonical": "#f6f4f0",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#23211f",
+          "#3c3a37",
+          "#575552",
+          "#73716e",
+          "#918f8b",
+          "#b8b7b4",
+          "#efeeed"
+        ]
+      },
+      "paper-ivory": {
+        "role": "neutral",
+        "displayName": "Marfim",
+        "canonical": "#fffdfa",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#222120",
+          "#3c3a38",
+          "#575552",
+          "#73716f",
+          "#918f8c",
+          "#b8b7b5",
+          "#efeeed"
+        ]
+      },
+      "ink-deep": {
+        "role": "neutral",
+        "displayName": "Tinta Profunda",
+        "canonical": "#1b2129",
+        "tonalRamp": [
+          "#090b0f",
+          "#1d2228",
+          "#353b44",
+          "#4f565f",
+          "#6b727c",
+          "#88909a",
+          "#b2b8bf",
+          "#eceff3"
+        ]
+      },
+      "ink-body": {
+        "role": "neutral",
+        "displayName": "Tinta Ardósia",
+        "canonical": "#273140",
+        "tonalRamp": [
+          "#070b12",
+          "#1b222d",
+          "#313b4b",
+          "#4b5666",
+          "#677284",
+          "#8490a2",
+          "#afb8c5",
+          "#eaeff6"
+        ]
+      },
+      "slate-muted": {
+        "role": "neutral",
+        "displayName": "Ardósia",
+        "canonical": "#586270",
+        "tonalRamp": [
+          "#080b11",
+          "#1c222b",
+          "#323b48",
+          "#4c5664",
+          "#687281",
+          "#85909f",
+          "#b0b8c3",
+          "#ebeff5"
+        ]
+      },
+      "sand-line": {
+        "role": "neutral",
+        "displayName": "Areia",
+        "canonical": "#d9d3c8",
+        "tonalRamp": [
+          "#0d0b07",
+          "#24211b",
+          "#3f3a31",
+          "#5a554b",
+          "#767167",
+          "#948e84",
+          "#bbb7af",
+          "#f0eeea"
+        ]
+      },
+      "card-top": {
+        "role": "neutral",
+        "displayName": "Branco Cartão",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
+      },
+      "card-bottom": {
+        "role": "neutral",
+        "displayName": "Areia Clara",
+        "canonical": "#faf8f3",
+        "tonalRamp": [
+          "#0c0b09",
+          "#23211f",
+          "#3c3a36",
+          "#575551",
+          "#73716d",
+          "#918f8a",
+          "#b8b7b4",
+          "#efeeed"
+        ]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "Branco sobre Tinta",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nome do candidato no herói (h1); reduz no tablet e no mobile."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de seção (h2) em caixa alta com tracking aberto e Tinta Marinho."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nome da empresa e cargo dentro de artigos de experiência (h3)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido e listas; parágrafos de bloco usam Tinta Ardósia."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rótulos de projeto (Projeto / Stack / Resultado) em caixa alta e tracking 0.07em."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-ambient",
+        "value": "0 18px 42px rgba(15, 23, 42, 0.06)",
+        "purpose": "Sombra ambiente da folha principal em desktop e tablet."
+      },
+      {
+        "name": "switch-float",
+        "value": "0 10px 24px rgba(15, 23, 42, 0.12)",
+        "purpose": "Sombra do seletor de idioma fixo no canto inferior direito no mobile."
+      }
+    ],
+    "motion": [
+      {
+        "name": "fade-up",
+        "value": "fade-up 400ms ease both",
+        "purpose": "Entrada dos blocos de seção (opacidade 0 → 1, translateY 8px → 0)."
+      },
+      {
+        "name": "ease-ui",
+        "value": "180ms ease",
+        "purpose": "Transições de background-color, color e border-color em botões e links."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "mobile-small",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Language Switch",
+      "kind": "nav",
+      "refersTo": "lang-button",
+      "description": "Seletor segmentado PT/EN com radios nativos ocultos e labels de 44px; estado ativo em tinta marinho, no fluxo do herói em todos os breakpoints.",
+      "html": "<div class=\"ds-lang-switch\" role=\"radiogroup\" aria-label=\"Seletor de idioma\"><input type=\"radio\" name=\"ds-lang\" id=\"ds-lang-pt\" value=\"pt\" class=\"ds-lang-input\" checked><label class=\"ds-lang-button\" for=\"ds-lang-pt\">PT</label><input type=\"radio\" name=\"ds-lang\" id=\"ds-lang-en\" value=\"en\" class=\"ds-lang-input\"><label class=\"ds-lang-button\" for=\"ds-lang-en\">EN</label></div>",
+      "css": ".ds-lang-switch { display: inline-flex; gap: 0; border: 1px solid #d9d3c8; background: #fffdfa; }\n.ds-lang-input { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }\n.ds-lang-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 14px; border: 0; border-left: 1px solid #d9d3c8; border-radius: 0; background: transparent; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.82rem; line-height: 1.72; letter-spacing: 0.08em; font-weight: 500; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }\n.ds-lang-button:first-of-type { border-left: 0; }\n.ds-lang-button:hover, .ds-lang-button:focus-visible { background: #e8eef5; color: #1f3a56; }\n#ds-lang-pt:checked + .ds-lang-button, #ds-lang-en:checked + .ds-lang-button { background: #1f3a56; color: #ffffff; }\n.ds-lang-input:focus-visible + .ds-lang-button { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+    },
+    {
+      "name": "Language Button (Inactive)",
+      "kind": "button",
+      "refersTo": "lang-button",
+      "description": "Label de 44px de um radio de idioma inativo, com hover em névoa azulada.",
+      "html": "<label class=\"ds-lang-button\" for=\"ds-lang-pt\">PT</label>",
+      "css": ".ds-lang-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 14px; border: 1px solid #d9d3c8; border-radius: 0; background: #fffdfa; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.82rem; line-height: 1.72; letter-spacing: 0.08em; font-weight: 500; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }\n.ds-lang-button:hover, .ds-lang-button:focus-visible { background: #e8eef5; color: #1f3a56; }\n.ds-lang-button:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+    },
+    {
+      "name": "Contact Link",
+      "kind": "custom",
+      "refersTo": "page-sheet",
+      "description": "Link primário da barra de contato em tinta marinho com sublinhado persistente e alvo de 44px; link secundário (GitHub) em ardósia.",
+      "html": "<a class=\"ds-contact-link\" href=\"mailto:mhenrique94@outlook.com\">mhenrique94@outlook.com</a>",
+      "css": ".ds-contact-link { display: inline-flex; align-items: center; min-height: 44px; color: #1f3a56; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 0.98rem; line-height: 1.72; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.35); transition: text-decoration-color 180ms ease, color 180ms ease; }\n.ds-contact-link:hover, .ds-contact-link:focus-visible { text-decoration-color: #1f3a56; color: #1f3a56; }\n.ds-contact-link:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }"
+    },
+    {
+      "name": "Section Block",
+      "kind": "card",
+      "refersTo": "section-heading",
+      "description": "Bloco editorial com hairline inferior, título em caixa alta e entrada fade-up.",
+      "html": "<section class=\"ds-section-block\"><h2 class=\"ds-section-heading\">Resumo profissional</h2><p class=\"ds-section-body\">Desenvolvedor Full-stack com trajetória sólida no ecossistema Python (Django e FastAPI) e JavaScript (Vue.js).</p></section>",
+      "css": ".ds-section-block { margin: 32px 0; padding-bottom: 24px; border-bottom: 1px solid #d9d3c8; animation: ds-fade-up 400ms ease both; }\n.ds-section-heading { margin: 0 0 16px; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1.06rem; font-weight: 600; line-height: 1.72; text-transform: uppercase; letter-spacing: 0.075em; color: #1f3a56; }\n.ds-section-body { margin: 0; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; font-size: 1rem; line-height: 1.72; color: #273140; }\n@keyframes ds-fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }\n@media (prefers-reduced-motion: reduce) { .ds-section-block { animation: none; } }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Cartão retangular de projeto com gradiente sutil, borda areia e rótulos internos.",
+      "html": "<article class=\"ds-project-card\"><div class=\"ds-project-head\"><strong>HelpMed</strong><a class=\"ds-project-link\" href=\"https://helpmed.app/\">Site</a></div><p class=\"ds-project-line\"><span class=\"ds-project-label\">Projeto</span>Plataforma de pesquisa médica com IA.</p><p class=\"ds-project-line\"><span class=\"ds-project-label\">Stack</span>Nuxt 3, Django, Supabase e Docker.</p></article>",
+      "css": ".ds-project-card { padding: 20px; border: 1px solid #d9d3c8; border-radius: 0; background: linear-gradient(180deg, #ffffff 0%, #faf8f3 100%); font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; }\n.ds-project-head { margin: 0 0 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: #1b2129; font-size: 1rem; }\n.ds-project-link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; color: #1f3a56; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(31, 58, 86, 0.25); white-space: nowrap; font-size: 0.9rem; letter-spacing: 0.03em; transition: text-decoration-color 180ms ease; }\n.ds-project-link:hover, .ds-project-link:focus-visible { text-decoration-color: #1f3a56; }\n.ds-project-link:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; }\n.ds-project-line { margin: 6px 0; color: #586270; font-size: 1rem; line-height: 1.72; }\n.ds-project-label { display: inline-block; min-width: 84px; margin-right: 8px; color: #1f3a56; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight: 600; }"
+    },
+    {
+      "name": "Page Sheet",
+      "kind": "custom",
+      "refersTo": "page-sheet",
+      "description": "Folha central de leitura em marfim, com borda areia e sombra ambiente larga.",
+      "html": "<main class=\"ds-page-sheet\"><h1 class=\"ds-page-title\">Marcelo Henrique da Silva</h1><p class=\"ds-page-role\">Desenvolvedor Full-stack | Especialista em Python e Vue.js</p></main>",
+      "css": ".ds-page-sheet { width: min(980px, 92vw); margin: 48px auto 64px; padding: 40px 44px; border: 1px solid #d9d3c8; border-radius: 0; background: #fffdfa; color: #1b2129; box-shadow: 0 18px 42px rgba(15, 23, 42, 0.06); font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; line-height: 1.72; }\n.ds-page-title { margin: 0; font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.012em; }\n.ds-page-role { margin: 12px 0 0; color: #586270; font-size: 1rem; font-weight: 500; }"
+    },
+    {
+      "name": "Focus Ring",
+      "kind": "custom",
+      "refersTo": "lang-button",
+      "description": "Anel de foco compartilhado por links e botões.",
+      "html": "<a class=\"ds-focus-target\" href=\"https://github.com/mhenrique94\">GitHub</a>",
+      "css": ".ds-focus-target { display: inline-flex; align-items: center; min-height: 44px; color: #586270; font-family: \"IBM Plex Sans\", \"Segoe UI\", sans-serif; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(88, 98, 112, 0.45); }\n.ds-focus-target:focus-visible { outline: 2px solid #1f3a56; outline-offset: 2px; color: #1f3a56; text-decoration-color: #1f3a56; }\n.ds-focus-target:hover { color: #1f3a56; text-decoration-color: #1f3a56; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "O Dossiê de Carreira",
+    "overview": "O sistema visual trata o currículo como um dossiê editorial impresso em papel de qualidade: uma folha sóbria e bem organizada, com hierarquia silenciosa, bordas finas e nenhum ornamento que dispute atenção com a trajetória profissional. O visitante deve sentir que está lendo um documento confiável, preparado com cuidado, e não um template genérico.\n\nO clima é sóbrio, confiável e humano. O papel quente (areia e marfim) suaviza a frieza do azul-marinho, enquanto o cinza-ardósia mantém metadados e textos de apoio em segundo plano. A tipografia única IBM Plex Sans (pesos 400, 500 e 600) sustenta toda a leitura.\n\nEste sistema rejeita ativamente três direções: aparência de template de banco de currículos (Word/Docs, colunas densas, excesso de caixas), estética de site de startup/marketing (gradientes berrantes, botões coloridos, badges, linguagem promocional) e portfólio criativo chamativo (animações vistosas, tipografia decorativa, efeitos que competem com o conteúdo).",
+    "keyCharacteristics": [
+      "Papel quente + tinta marinho, sem cores saturadas.",
+      "Uma única família tipográfica, com hierarquia por caixa, peso e tracking — não por tamanho exagerado.",
+      "Cantos retos (0px) e separação por hairlines areia de 1px.",
+      "Uma folha central levemente elevada sobre fundo com washes radiais discretos.",
+      "Movimento contido: fade-up de 400ms na entrada dos blocos e transições de 180ms em estados de interação."
+    ],
+    "rules": [
+      {
+        "name": "The Warm Paper Rule",
+        "body": "Todo neutro de superfície permanece quente (areia ou marfim); o fundo da página nunca é branco puro, e o branco puro só aparece como topo do gradiente dos cartões ou como texto sobre a tinta.",
+        "section": "colors"
+      },
+      {
+        "name": "The Navy Ink Rule",
+        "body": "A Tinta Marinho marca estrutura e ação (títulos, links, estado ativo, foco), nunca preenchimento decorativo de grandes áreas.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Column Rule",
+        "body": "O conteúdo flui em uma única coluna centrada; nenhuma grade multicoluna, sidebar ou card de estatística é introduzida.",
+        "section": "layout"
+      },
+      {
+        "name": "The Sheet on the Desk Rule",
+        "body": "Uma única folha elevada por vez; dentro dela não há sombras, apenas hairlines. No mobile, nada recebe elevação.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Corner Rule",
+        "body": "Cantos são sempre retos (0px); nada de pills, chips arredondados ou cantos suavizados.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Divisores e contornos usam 1px sólido em Areia; nunca sombras internas ou bordas grossas.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do manter o papel quente como base (`#f6f4f0`) e a folha em Marfim (`#fffdfa`), separados por hairline Areia (`#d9d3c8`).",
+      "Do usar Tinta Marinho (`#1f3a56`) apenas em estrutura e ação: `h2`, links de contato e projeto, botão de copiar e-mail, estado ativo do idioma, rótulos e foco.",
+      "Do preservar cantos retos (0px) e bordas de 1px em todos os componentes.",
+      "Do manter a hierarquia tipográfica contida: `h2` em caixa alta e 1.06rem com tracking 0.075em, corpo 1rem com entrelinha 1.72 e medida de 60ch no texto corrido.",
+      "Do concentrar a elevação na folha (`0 18px 42px rgba(15, 23, 42, 0.06)`) em desktop e tablet; no mobile nada recebe elevação.",
+      "Do respeitar o anel de foco de 2px em Tinta Marinho com offset de 2px, manter alvos de toque ≥44px e desligar movimento sob `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't parecer template de banco de currículos: sem colunas densas, tabelas de experiência ou excesso de caixas aninhadas.",
+      "Don't adotar estética de startup/marketing: sem gradientes saturados, botões coloridos, badges ou linguagem promocional.",
+      "Don't transformar o currículo em portfólio criativo chamativo: sem animações vistosas, tipografia decorativa ou efeitos que competem com o texto.",
+      "Don't usar `border-radius` em nenhum componente nem pills/chips arredondados.",
+      "Don't usar branco puro como fundo da página ou da folha; o branco puro se limita ao topo do gradiente dos cartões e ao texto sobre a tinta.",
+      "Don't adicionar sombras dentro da folha; a separação interna é feita por hairlines Areia."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "175a6da2cf48ba153f636c1c8176f123857dc9c9ef37b97f04d09dac7ee83d4b"
+  }
+}
