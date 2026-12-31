@@ -72,6 +72,13 @@ h3 {
   font-weight: 500;
 }
 
+h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
 p,
 li {
   font-size: 1rem;
@@ -200,6 +207,52 @@ li {
   margin-top: 28px;
   padding-top: 28px;
   border-top: 1px solid var(--line);
+}
+
+.role-timeline {
+  position: relative;
+  margin-top: 14px;
+  padding-left: 20px;
+}
+
+.role-timeline::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 9px;
+  bottom: 9px;
+  width: 1px;
+  background: var(--line);
+}
+
+.role-entry {
+  position: relative;
+}
+
+.role-entry + .role-entry {
+  margin-top: 22px;
+}
+
+.role-entry::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1.5px solid var(--muted);
+}
+
+.role-entry.is-current::before {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.role-entry .meta {
+  margin: 2px 0 10px;
+  font-size: 0.9rem;
 }
 
 .block .job-summary {
